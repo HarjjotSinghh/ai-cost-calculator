@@ -160,7 +160,32 @@ Visit the [deployment guide](./DEPLOYMENT.md) for:
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+Contributions are welcome! We especially appreciate help with:
+
+- **Adding new AI models** and their pricing data
+- **Updating existing pricing** when models change
+- **Improving the user interface**
+- **Adding new features**
+
+### Adding New Models
+
+Want to add a new AI model? Check out our comprehensive [Contributing Guide](./CONTRIBUTING.md) for detailed instructions on how to:
+
+- Find accurate pricing information
+- Add new models to the database
+- Follow naming conventions
+- Test your changes
+- Submit a pull request
+
+### Quick Start for Contributors
+
+1. Fork the repository
+2. Add your model data to `src/data/pricing.ts`
+3. Run `npm run validate` to check for issues
+4. Test locally with `npm run dev`
+5. Submit a pull request
+
+See [EXAMPLE.md](./EXAMPLE.md) for a step-by-step example of adding a new model.
 
 ## License
 

@@ -57,9 +57,9 @@ Before adding a model, ensure you have **current and accurate pricing** from off
 
 #### ID Format
 - Use lowercase letters
-- Use hyphens to separate words
+- Use hyphens or periods to separate words
 - Be descriptive but concise
-- Examples: `gpt-4o`, `claude-3-5-sonnet`, `gemini-1.5-pro`
+- Examples: `gpt-4o`, `claude-3.5-sonnet`, `gemini-1.5-pro`
 
 #### Provider Names
 - Use the official company name
